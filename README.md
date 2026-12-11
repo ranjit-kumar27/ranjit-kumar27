@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,100:7dd3fc\&height=220\&section=header\&text=Ranjit%20Kumar\&fontSize=52\&fontColor=7dd3fc\&desc=Final-Year%20CSE%20Student%20%7C%20Java%20Backend%20Developer\&descSize=20\&descAlignY=58\&animation=twinkling\&fontAlignY=38)
+![Header](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,100:7dd3fc\&height=220\&section=header\&text=Ranjit%20Kumar\&fontSize=52\&fontColor=7dd3fc\&desc=Final-Year%20CSE%20Student%20%7C%20Java%20full-stack%20Developer\&descSize=20\&descAlignY=58\&animation=twinkling\&fontAlignY=38)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1200\&color=7dd3fc\&center=true\&vCenter=true\&width=700\&lines=Java+%26+Spring+Boot+Backend+Developer;Building+Taskly+%E2%80%94+an+AI+React+Code+Generator;Microservices+%7C+Kafka+%7C+Eureka+%7C+JWT;ML-based+Disease+Prediction+with+Flask+%26+SVM;500%2B+DSA+Problems+Solved;Oracle+OCI+Certified+in+Generative+AI)](https://github.com/ranjit-kumar27)
 
