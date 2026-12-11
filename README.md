@@ -18,7 +18,7 @@
 ```typescript
 const ranjit = {
   name: "Ranjit Kumar",
-  title: "Final-Year CSE Student & Java Backend Developer",
+  title: "Final-Year CSE Student & Java full-stack Developer",
 
   education:
     "B.E. CSE @ Jaypee University of Engineering and Technology, Guna (2023–2027)",
